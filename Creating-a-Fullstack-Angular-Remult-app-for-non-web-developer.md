@@ -54,7 +54,7 @@ When developing an angular application in a dev environment we'll need two serve
 ### Running the dev environment
 ```sh
 npm run dev
-``
+```
 
 
 **Great, now we can start**
